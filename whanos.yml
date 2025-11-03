@@ -1,0 +1,7 @@
+# Simple whanos.yml example
+# Deploys application with 2 replicas and exposes port 8080
+
+deployment:
+  replicas: 2
+  ports:
+    - 8080
